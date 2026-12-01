@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Zecat
+Name[zh_CN]=Zecat
+Comment=Start Zecat in the system tray
+Comment[zh_CN]=在系统托盘中启动 Zecat
+Exec=zecat
+Icon=zecat
+Terminal=false
+NoDisplay=true
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=3

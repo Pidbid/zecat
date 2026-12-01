@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=Zecat
+Name[zh_CN]=Zecat
+GenericName=Zellij Session Manager
+GenericName[zh_CN]=Zellij 会话管理器
+Comment=Manage Zellij sessions from the system tray
+Comment[zh_CN]=从系统托盘管理 Zellij 会话
+TryExec=zecat
+Exec=zecat
+Icon=zecat
+Terminal=false
+Categories=Utility;
+Keywords=zellij;terminal;session;tray;
+Keywords[zh_CN]=zellij;终端;会话;托盘;
+StartupNotify=false
+StartupWMClass=zecat
